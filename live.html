@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AR-Powered Live Commerce Platform | Live Session</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="live" class="min-h-screen">
+    <div id="navbar"></div>
+
+    <main class="mx-auto mt-8 grid max-w-7xl gap-6 px-5 lg:grid-cols-3 lg:px-8">
+      <section class="lg:col-span-2">
+        <div id="videoWidget"></div>
+        <div id="reactionWidget"></div>
+        <div id="liveProductSpotlight"></div>
+      </section>
+
+      <aside id="chatWidget" class="lg:col-span-1"></aside>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

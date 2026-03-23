@@ -1,0 +1,6 @@
+
+> ar-commerce-backend@1.0.0 dev
+> node server.js
+
+Database connected via Prisma
+Server running on port 5000
